@@ -1,7 +1,8 @@
 (() => {
   const STORAGE_KEY = "pr-theme";
   const root = document.documentElement;
-  const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
+  /* Für Demo auf light gestellt. */
+  const mediaQuery = window.matchMedia("(prefers-color-scheme: light)");
 
   function readStoredTheme() {
     try {
